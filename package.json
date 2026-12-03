@@ -1,0 +1,9 @@
+{
+  "name": "instruments-data-7b",
+  "version": "1.0.0",
+  "description": "CRUD de instrumentos con foto, para Vercel + base de datos Postgres (Neon) de Vercel",
+  "type": "module",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  }
+}
